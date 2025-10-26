@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TDAH – Entendendo e Amenizando</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>TDAH – Entendendo e Amenizando</h1>
+    <p>Informações sobre o Transtorno do Déficit de Atenção com Hiperatividade (TDAH) e estratégias para lidar melhor.</p>
+  </header>
+
+  <section id="what-is">
+    <h2>O que é o TDAH?</h2>
+    <div class="image-container">
+      <!-- Aqui você insere uma imagem ilustrativa -->
+      <img src="imagens/tdah-cerebro.jpg" alt="Cérebro e TDAH">
+    </div>
+    <p>
+      O TDAH é um transtorno neurodesenvolvimental caracterizado por padrões persistentes de desatenção, hiperatividade e impulsividade que comprometem o funcionamento ou o desenvolvimento. :contentReference[oaicite:3]{index=3}  
+      Entre os sintomas comuns estão: dificuldade de manter atenção, esquecimento de tarefas, inquietação, agir por impulso e problemas para organizar atividades.
+    </p>
+  </section>
+
+  <section id="causes">
+    <h2>Causas e fatores</h2>
+    <p>
+      As causas do TDAH envolvem fatores genéticos e ambientais. Alguns estudos apontam para diferenças em regiões cerebrais como o córtex pré-frontal, gânglios da base e cíngulo anterior. :contentReference[oaicite:4]{index=4}  
+      Fatores ambientais como baixo peso ao nascer ou exposição a toxinas também podem colaborar.
+    </p>
+  </section>
+
+  <section id="coping">
+    <h2>Como amenizar os sintomas</h2>
+    <div class="image-container">
+      <img src="imagens/estrategias-tdah.jpg" alt="Estratégias para TDAH">
+    </div>
+    <ul>
+      <li><strong>Rotina e organização:</strong> Manter horários regulares de sono, alimentação e atividade física.</li>
+      <li><strong>Ambiente estruturado:</strong> Minimizar distrações, usar listas de tarefas, dividir atividades em partes menores.</li>
+      <li><strong>Terapia comportamental:</strong> Técnicas de modificação de comportamento, treino de habilidades organizacionais.</li>
+      <li><strong>Exercício físico:</strong> Atividades regulares ajudam no controle da impulsividade e na regulação emocional.</li>
+      <li><strong>Alimentação saudável:</strong> Embora não exista “alimento milagroso”, manter dieta equilibrada e dormir bem contribui. :contentReference[oaicite:5]{index=5}</li>
+      <li><strong>Uso de tecnologia assistiva:</strong> Aplicativos, alarmes, planejadores visuais ajudam no dia-a-dia.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 – Informações somente para fins educativos. Consulte um profissional de saúde para diagnóstico e tratamento.</p>
+  </footer>
+</body>
+</html>
